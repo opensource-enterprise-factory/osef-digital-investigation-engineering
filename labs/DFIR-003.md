@@ -1,0 +1,39 @@
+# DFIR-003 — Investigation défensive de fraude interbancaire simulée
+
+**Statut : proposé, non exécuté** | **Difficulté :** avancé | **Charge pédagogique indicative :** 5 jours
+
+## Finalité et périmètre
+Démontrer une capacité d'investigation défensive dans un environnement expressément autorisé, sans collecte de données personnelles ni accès à un système tiers. Restitution explicite des limites et de la chaîne de preuve.
+
+## Architecture et composants proposés
+Générateur de virements fictifs; journaux applicatifs de prestataire; PostgreSQL; moteur de corrélation Python; Timesketch facultatif.
+
+### Justification et alternatives
+Relier événements métiers et techniques avec horodatage normalisé aide l'enquête ; PostgreSQL et Python limitent les prérequis et facilitent l'audit.
+
+## Prérequis
+VM test, Python 3, PostgreSQL, transactions strictement synthétiques, typologie de fraude documentée, règles d'accès par rôles.
+
+## Étapes de réalisation
+1. Définir scénario de virements fictifs et clés de corrélation. 2. Générer comptes et transferts non réels. 3. Produire logs de session, autorisation et exécution. 4. Ingest et normaliser horodatages UTC. 5. Repérer écarts de validation et transactions anormales. 6. Produire timeline et dossier de faits sans accusation.
+
+## Critères de validation
+Les événements attendus sont retrouvés avec lien aux journaux; faux positifs quantifiés; piste d'audit exportable; aucune donnée bancaire réelle.
+
+## Mesures et preuves attendues
+- README d'installation reproductible et inventaire des dépendances, licences, versions et images, avec SBOM si pertinent.
+- Diagramme de flux de données et matrice des autorisations ; résultats des tests, empreintes des données et horodatages UTC.
+- Rapport d'investigation distinguant observation, interprétation et incertitude ; procédure de réinitialisation.
+
+## Coûts et risques
+Estimer vCPU/RAM, stockage, trafic, heures d'ingénierie et rétention **avant** le test ; aucun coût réel n'a été validé. Risques : divulgation, altération, erreurs d'horloge, défauts de contrôle d'accès, incompréhension juridique.
+
+## Source technique ou institutionnelle
+https://cert.europa.eu/publications/threat-intelligence/cb26-12/
+
+## Checklist
+- [ ] Valider mandat d'exercice, versions/licences et architecture
+- [ ] Créer IaC et tests dans une PR
+- [ ] Déployer uniquement en environnement isolé
+- [ ] Exécuter jeux synthétiques et collecter résultats
+- [ ] Relecture sécurité, juridique et documentation
