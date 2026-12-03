@@ -37,3 +37,6 @@ https://www.interpol.int/content/download/13501/file/INTERPOL_DFL_GlobalGuidelin
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## Extension de veille 2026-12-03
+Dossier d'échange interinstitutionnel fictif (WATCH-009/013), +4 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.

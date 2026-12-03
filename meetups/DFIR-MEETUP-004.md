@@ -32,3 +32,6 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 - [ ] Démonstration reproductible et vidéo de repli
 - [ ] Données synthétiques, licences et mentions de confidentialité vérifiées
 - [ ] Mesure de satisfaction et suivi commercial volontaire
+
+## Extension de veille 2026-12-03
+Séquence coopération, GIABA et DFRWS, WATCH-009/012/013. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
