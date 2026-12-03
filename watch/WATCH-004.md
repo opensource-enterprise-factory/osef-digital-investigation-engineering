@@ -1,10 +1,10 @@
 # WATCH-004 — Guidelines INTERPOL pour les laboratoires de criminalistique numérique
 
 - **Édition OSEF :** 2026-12-02
-- **Publication citée :** 2026-12-02
+- **Publication citée :** date non établie ; consultation 2026-12-02
 - **Date des faits :** référence historique, non événement du jour
 - **Statut :** fait documenté par la source citée, avec limites explicites
-- **Source vérifiable :** https://www.interpol.int/en/content/download/13501/file/INTERPOL_DFL_GlobalGuidelinesDigitalForensicsLaboratory.pdf
+- **Source vérifiable :** https://www.interpol.int/content/download/13501/file/INTERPOL_DFL_GlobalGuidelinesDigitalForensicsLaboratory.pdf?inLanguage=eng-GB
 
 ## Synthèse et preuve
 Les directives INTERPOL décrivent les pratiques de laboratoire : traitement des preuves, chaîne de garde, comptes rendus, assurance qualité et compétences. Ce document est un référentiel à confronter aux règles locales et éditions à jour.

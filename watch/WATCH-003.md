@@ -1,7 +1,7 @@
 # WATCH-003 — OSDFIR Infrastructure et ses charts Helm
 
 - **Édition OSEF :** 2026-12-02
-- **Publication citée :** 2026-12-02
+- **Publication citée :** date non établie ; consultation 2026-12-02
 - **Date des faits :** référence technique, pas une annonce du jour
 - **Statut :** fait documenté par la source citée, avec limites explicites
 - **Source vérifiable :** https://github.com/google/osdfir-infrastructure
@@ -28,3 +28,5 @@ Créer un Lab GitOps isolé, en réseau privé, puis mesurer coût, sécurité, 
 - [ ] Éligibilité et faisabilité économique auprès de clients, sans les contacter
 
 *Fiche de veille — non validation judiciaire ni avis juridique.*
+
+Documentation : https://google.github.io/osdfir-infrastructure/ ; projet non officiel Google, accès interne par défaut.

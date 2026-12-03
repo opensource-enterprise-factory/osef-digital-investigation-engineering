@@ -19,3 +19,9 @@ Rendre l'investigation numérique reproductible, légale, vérifiable et accessi
 **PR-only** : aucune modification directe sur `main` pour les évolutions. Infrastructure as Code, revues, tests et documentation, traçabilité. Ne pas stocker de preuves réelles, secrets, données personnelles ou dossiers d'enquête dans ce dépôt public.
 
 Site : https://osef.africascaler.com
+
+- [Backlog opérationnel](roadmap/BACKLOG.md)
+- [Revue des licences](governance/LICENSE-REVIEW.md)
+
+- [Veille du 3 décembre](watch/2026-12-03.md)
+- [Extensions opérationnelles](roadmap/2026-12-03-EXTENSIONS.md)

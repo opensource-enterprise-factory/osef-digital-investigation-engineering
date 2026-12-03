@@ -1,7 +1,7 @@
 # WATCH-005 — OpenRelik : workflows collaboratifs d'analyse forensique
 
 - **Édition OSEF :** 2026-12-02
-- **Publication citée :** 2026-12-02
+- **Publication citée :** date non établie ; consultation 2026-12-02
 - **Date des faits :** référence technique, non événement du jour
 - **Statut :** fait documenté par la source citée, avec limites explicites
 - **Source vérifiable :** https://github.com/openrelik
@@ -28,3 +28,5 @@ Tester intégrations et isolation, puis comparer OpenRelik avec la gestion de do
 - [ ] Éligibilité et faisabilité économique auprès de clients, sans les contacter
 
 *Fiche de veille — non validation judiciaire ni avis juridique.*
+
+Source complémentaire : https://github.com/openrelik/openrelik-server — Apache-2.0 pour le serveur, autres composants à vérifier.
