@@ -37,3 +37,6 @@ https://cert.europa.eu/publications/threat-intelligence/cb26-12/
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## Extension de veille 2026-12-03
+Rapprochement KYB/factures/paiements fictifs (WATCH-010/011), +4 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.

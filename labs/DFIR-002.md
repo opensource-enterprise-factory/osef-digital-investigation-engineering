@@ -29,7 +29,7 @@ Trace de chaque transfert; empreintes cohérentes, altération volontaire détec
 Estimer vCPU/RAM, stockage, trafic, heures d'ingénierie et rétention **avant** le test ; aucun coût réel n'a été validé. Risques : divulgation, altération, erreurs d'horloge, défauts de contrôle d'accès, incompréhension juridique.
 
 ## Source technique ou institutionnelle
-https://www.interpol.int/en/content/download/13501/file/INTERPOL_DFL_GlobalGuidelinesDigitalForensicsLaboratory.pdf
+https://www.interpol.int/content/download/13501/file/INTERPOL_DFL_GlobalGuidelinesDigitalForensicsLaboratory.pdf?inLanguage=eng-GB
 
 ## Checklist
 - [ ] Valider mandat d'exercice, versions/licences et architecture
@@ -37,3 +37,6 @@ https://www.interpol.int/en/content/download/13501/file/INTERPOL_DFL_GlobalGuide
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## Extension de veille 2026-12-03
+Benchmark reproductible de chaîne de garde (WATCH-012), +3 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
