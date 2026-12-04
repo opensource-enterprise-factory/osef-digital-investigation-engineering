@@ -6,3 +6,8 @@
 - [UP-004 — DFIR-IRIS](UP-004.md)
 - [UP-005 — Autopsy / Sleuth Kit](UP-005.md)
 - [UP-006 — Plaso](UP-006.md)
+
+- [UP-007 — Zeek](UP-007.md)
+- [UP-008 — Hayabusa](UP-008.md)
+- [UP-009 — AVML](UP-009.md)
+- [UP-010 — MVT](UP-010.md)

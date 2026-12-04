@@ -32,3 +32,6 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 - [ ] Démonstration reproductible et vidéo de repli
 - [ ] Données synthétiques, licences et mentions de confidentialité vérifiées
 - [ ] Mesure de satisfaction et suivi commercial volontaire
+
+## Extension 2026-12-04
+Zeek et Hayabusa : logs synthétiques, correctifs, preuve et chronologie. [Programme, durée, public et intervenants potentiels](../roadmap/2026-12-04-EXTENSIONS.md). Aucun contact ni date de Meetup validés.

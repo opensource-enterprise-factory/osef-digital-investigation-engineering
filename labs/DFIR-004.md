@@ -37,3 +37,6 @@ https://cert.europa.eu/publications/threat-intelligence/cb26-12/
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## Extension de veille 2026-12-04
+Gouvernance de l'investigation d'agents IA, WATCH 017, issue #8, +3 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.
