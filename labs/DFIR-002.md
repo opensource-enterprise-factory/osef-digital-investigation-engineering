@@ -40,3 +40,6 @@ https://www.interpol.int/content/download/13501/file/INTERPOL_DFL_GlobalGuidelin
 
 ## Extension de veille 2026-12-03
 Benchmark reproductible de chaîne de garde (WATCH-012), +3 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
+
+## Extension de veille 2026-12-04
+Intégrité mémoire et artefacts mobiles consentis, WATCH 016, 018, issue #2, +5 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.

@@ -22,3 +22,12 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-013 — GIABA — 46e plénière annoncée à Saly](WATCH-013.md)
 
 [Briefing et couverture](2026-12-03.md)
+
+## Édition 2026-12-04
+- [WATCH-014 — Zeek — correctifs de sécurité 9.0.2 / 8.0.12](WATCH-014.md)
+- [WATCH-015 — Hayabusa 4.5.1 — intégrité VHDX et détection audit Windows](WATCH-015.md)
+- [WATCH-016 — AVML 0.22.0 — robustesse de l'acquisition mémoire Linux](WATCH-016.md)
+- [WATCH-017 — INTERPOL — IA responsable, accès légal aux preuves et coopération UE](WATCH-017.md)
+- [WATCH-018 — MVT 2026.11.30 — fiabilité mobile et licence à consentement](WATCH-018.md)
+
+[Briefing et couverture](2026-12-04.md)

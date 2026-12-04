@@ -37,3 +37,6 @@ https://github.com/google/timesketch
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## Extension de veille 2026-12-04
+Réseau Zeek et chronologie Windows Hayabusa, WATCH 014, 015, issue #4, +6 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.

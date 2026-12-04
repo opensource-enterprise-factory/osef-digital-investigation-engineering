@@ -9,3 +9,11 @@
 | IRIS-web | LGPL-3.0 (dépôt principal) | https://github.com/dfir-iris/iris-web |
 
 OSDFIR, GRR, Yeti, Hashr, dfTimewolf, Sleuth Kit, autres composants OpenRelik, sous-modules IRIS et dépendances : vérification restante. Aucun audit transitif ni validation juridique. Épingler versions et digests, générer SBOM, vérifier notices, redistribution et licences avant recette. IRIS v3 bêta non recommandé en production par son README ; choisir une version stable après revue.
+
+## Complément 2026-12-04
+- WATCH-014 : BSD selon README https://github.com/zeek/zeek ; vérifier texte du tag et sous-composants. Workshop Europe au CERN les 17–18 mars 2027, appel à présentations ouvert, date limite non confirmée.
+- WATCH-015 : AGPL v3 pour le moteur ; DRL 1.1 pour les règles ; CLA autorisant certains usages propriétaires des contributions selon README. Vérifier texte des règles, tag et CLA avant redistribution ou contribution. Pas de contournement EDR.
+- WATCH-016 : MIT pour le code principal, texte de main consulté ; tag, dépendances et binaires à contrôler.
+- WATCH-017 : Communiqués institutionnels ; pas de licence logicielle applicable. Silver Notice déjà WATCH-009 ; pas de nouvelle fiche sur ce mécanisme.
+- WATCH-018 : MVT License 1.1, adaptée de MPL 2.0 avec restriction d'usage. Ne pas la classer comme logiciel libre/open source au sens sans restriction d'usage. Vérifier licence au tag ; pas d'offre de surveillance ou d'investigation adversariale.
+- MISP core AGPL v3 selon https://github.com/MISP/MISP ; modules et tags à vérifier séparément. Aucun audit transitif effectué.
