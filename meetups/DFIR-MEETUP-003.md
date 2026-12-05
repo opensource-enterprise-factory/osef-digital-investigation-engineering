@@ -35,3 +35,7 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 
 ## Extension 2026-12-04
 Mandats d'investigation IA, minimisation et revue. [Programme, durée, public et intervenants potentiels](../roadmap/2026-12-04-EXTENSIONS.md). Aucun contact ni date de Meetup validés.
+
+## Complément 2026-12-05 — WATCH-020
+30 min au Meetup 003 : 10 min incident et prudence d'attribution, 10 min reconstruction et restauration simulée, 10 min débat. Public RSSI, DSI administration, SRE, DPO ; intervenants possibles : responsable CSIRT, juriste, ingénieur fiabilité.
+[Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.

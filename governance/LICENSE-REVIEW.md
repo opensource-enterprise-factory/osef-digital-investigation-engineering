@@ -17,3 +17,6 @@ OSDFIR, GRR, Yeti, Hashr, dfTimewolf, Sleuth Kit, autres composants OpenRelik, s
 - WATCH-017 : Communiqués institutionnels ; pas de licence logicielle applicable. Silver Notice déjà WATCH-009 ; pas de nouvelle fiche sur ce mécanisme.
 - WATCH-018 : MVT License 1.1, adaptée de MPL 2.0 avec restriction d'usage. Ne pas la classer comme logiciel libre/open source au sens sans restriction d'usage. Vérifier licence au tag ; pas d'offre de surveillance ou d'investigation adversariale.
 - MISP core AGPL v3 selon https://github.com/MISP/MISP ; modules et tags à vérifier séparément. Aucun audit transitif effectué.
+
+## Complément 2026-12-05
+ALEAPP v2026.5.0 : code MIT selon release et LICENSE main ; notices embarquées MIT/BSD-3-Clause et dépendances copyleft à inventorier, dont simplekml LGPL selon les mainteneurs. https://github.com/abrignoni/ALEAPP/releases ; https://github.com/abrignoni/ALEAPP/blob/main/LICENSE. Python 3.11 : PSF License Agreement et notices tierces https://docs.python.org/3.11/license.html. SQLite et autres dépendances : vérification au choix de la distribution. IRIS LGPL3 selon https://github.com/dfir-iris/iris-web ; version stable et licences transitives non validées. Rapports Europol/Canada : pas de licence logicielle applicable ; paraphrase et liens. Aucun audit binaire effectué.

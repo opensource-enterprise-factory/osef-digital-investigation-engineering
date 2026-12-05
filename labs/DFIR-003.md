@@ -40,3 +40,6 @@ https://cert.europa.eu/publications/threat-intelligence/cb26-12/
 
 ## Extension de veille 2026-12-03
 Rapprochement KYB/factures/paiements fictifs (WATCH-010/011), +4 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
+
+## Extension de veille 2026-12-05 — WATCH-019
+Fraude logistique et KYB. +2 JP proposés, 220 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.

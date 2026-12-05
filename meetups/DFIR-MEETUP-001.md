@@ -35,3 +35,7 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 
 ## Extension 2026-12-04
 AVML et artefacts mobiles : intégrité, consentement, données fictives. [Programme, durée, public et intervenants potentiels](../roadmap/2026-12-04-EXTENSIONS.md). Aucun contact ni date de Meetup validés.
+
+## Complément 2026-12-05 — WATCH-021
+45 min au Meetup 001 : 10 min licences et consentement, 15 min qualification de paquet et analyse de fixtures, 10 min comparaison des résultats, 10 min questions. Public CERT/CSIRT, analystes, universités, DPO ; intervenants potentiels : mainteneur LEAPP, formateur DFIR, DPO.
+[Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.

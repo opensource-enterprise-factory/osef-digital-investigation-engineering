@@ -35,3 +35,7 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 
 ## Extension de veille 2026-12-03
 Séquence KYB et fraude, WATCH-010/011. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
+
+## Complément 2026-12-05 — WATCH-019
+45 min : 10 contexte Europol et KYB, 15 démo commandes/règlements synthétiques, 10 discussion erreurs et preuves, 10 questions et contrôles. Public : transitaires, banques, PSP, responsables achats et fraude. Intervenants potentiels par fonction : responsable sûreté logistique, conformité bancaire, ingénieur data, juriste.
+[Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.

@@ -31,3 +31,10 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-018 — MVT 2026.11.30 — fiabilité mobile et licence à consentement](WATCH-018.md)
 
 [Briefing et couverture](2026-12-04.md)
+
+## Édition 2026-12-05
+- [WATCH-019 — Europol — fraude numérique dans le transport de marchandises](WATCH-019.md)
+- [WATCH-020 — Canada — incident NEXCOL et attribution prudente à des outils IA](WATCH-020.md)
+- [WATCH-021 — ALEAPP v2026.5.0 — interface commune et qualification de distribution](WATCH-021.md)
+
+[Briefing et couverture](2026-12-05.md)
