@@ -43,3 +43,6 @@ Benchmark reproductible de chaîne de garde (WATCH-012), +3 JP proposés. [Archi
 
 ## Extension de veille 2026-12-04
 Intégrité mémoire et artefacts mobiles consentis, WATCH 016, 018, issue #2, +5 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.
+
+## Extension de veille 2026-12-05 — WATCH-021
+Qualification ALEAPP et intégrité d'artefacts Android synthétiques. +2 JP proposés, 220 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.

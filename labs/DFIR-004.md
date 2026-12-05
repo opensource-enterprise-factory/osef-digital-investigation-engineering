@@ -40,3 +40,6 @@ https://cert.europa.eu/publications/threat-intelligence/cb26-12/
 
 ## Extension de veille 2026-12-04
 Gouvernance de l'investigation d'agents IA, WATCH 017, issue #8, +3 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.
+
+## Extension de veille 2026-12-05 — WATCH-020
+Chronologie d'incident et restauration vérifiée. +1 JP proposés, 110 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.
