@@ -39,3 +39,7 @@ AVML et artefacts mobiles : intégrité, consentement, données fictives. [Progr
 ## Complément 2026-12-05 — WATCH-021
 45 min au Meetup 001 : 10 min licences et consentement, 15 min qualification de paquet et analyse de fixtures, 10 min comparaison des résultats, 10 min questions. Public CERT/CSIRT, analystes, universités, DPO ; intervenants potentiels : mainteneur LEAPP, formateur DFIR, DPO.
 [Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.
+
+
+## Module complémentaire — 2026-12-06
+30 min : 8 min limites de l'instrumentation ; 12 min démonstration de journaux et oracle d'une app fictive ; 5 min licences ; 5 min Q/R. Public ingénieurs DFIR, QA, chercheurs ; intervenants à qualifier : développeur de test, référent forensic, juriste. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.

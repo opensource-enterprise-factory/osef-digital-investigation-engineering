@@ -43,3 +43,7 @@ Rapprochement KYB/factures/paiements fictifs (WATCH-010/011), +4 JP proposés. [
 
 ## Extension de veille 2026-12-05 — WATCH-019
 Fraude logistique et KYB. +2 JP proposés, 220 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.
+
+
+## Extension proposée — 2026-12-06
+WATCH 022, 025. Actifs virtuels — dossier AML/KYB synthétique. Générateur Python de 60 transactions et 12 sociétés/PSAV fictifs → fichiers CSV/JSON locaux → graphe relationnel SQL (SQLite) → règles documentées → dossier IRIS fictif ou export JSON et registre SHA-256. Aucun réseau blockchain réel ni donnée d'identité. 60 transactions reproductibles ; 6 incohérences attendues identifiées ou écarts expliqués ; précision/rappel calculés ; 0 identité réelle ; aucun rattachement automatique à une personne ; hash avant/après identique ; export rejeté sans mandat. Charge maximale 3 JP, coût de développement 330000 FCFA. [Spécification complète](../roadmap/2026-12-06-EXTENSIONS.md) ; issue #7. Non exécutée.
