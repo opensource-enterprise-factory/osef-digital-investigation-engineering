@@ -37,3 +37,7 @@ https://github.com/google/osdfir-infrastructure
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+
+## Extension proposée — 2026-12-06
+WATCH 023. Cloud/Kubernetes forensic readiness — provenance des rapports de posture. Réutiliser les sorties JSON synthétiques du COMP-LAB-004 → collecteur local → manifeste version/framework/provenance → comparateur de rapports → dossier DFIR-001. Pas de scan réel ; un contrôle manuel reste indéterminé tant qu'il n'est pas revu. 12 contrôles comparés ; 3 manuels non convertis en PASS ; détection changement de mapping ; métadonnées source/horodatage/outil complètes ; export sans secrets et empreinte vérifiée. Charge maximale 2 JP, coût de développement 220000 FCFA. [Spécification complète](../roadmap/2026-12-06-EXTENSIONS.md) ; issue #6. Non exécutée.

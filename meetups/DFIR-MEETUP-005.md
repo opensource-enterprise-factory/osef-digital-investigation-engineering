@@ -35,3 +35,7 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 
 ## Extension 2026-12-04
 Zeek et Hayabusa : logs synthétiques, correctifs, preuve et chronologie. [Programme, durée, public et intervenants potentiels](../roadmap/2026-12-04-EXTENSIONS.md). Aucun contact ni date de Meetup validés.
+
+
+## Module complémentaire — 2026-12-06
+40 min : 10 évolution CIS et limites ; 15 comparaison de rapports ; 10 collecte et intégrité ; 5 questions. Public DSI, RSSI, SRE, audit. Intervenants à qualifier : référent COMP, ingénieur plateforme, auditeur. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.

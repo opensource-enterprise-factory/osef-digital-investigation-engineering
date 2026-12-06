@@ -39,3 +39,7 @@ Séquence KYB et fraude, WATCH-010/011. [Architecture, coûts et recette / progr
 ## Complément 2026-12-05 — WATCH-019
 45 min : 10 contexte Europol et KYB, 15 démo commandes/règlements synthétiques, 10 discussion erreurs et preuves, 10 questions et contrôles. Public : transitaires, banques, PSP, responsables achats et fraude. Intervenants potentiels par fonction : responsable sûreté logistique, conformité bancaire, ingénieur data, juriste.
 [Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.
+
+
+## Module complémentaire — 2026-12-06
+45 min : 10 enjeux GIABA et GAFI 15 ; 15 démonstration rapprochement fictif ; 10 limites d'attribution et gouvernance ; 10 échanges. Public : CENTIF, ANIF, banques, PSP/PSAV autorisés, superviseurs. Intervenants à qualifier : responsable AML, juriste régional, ingénieur données. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.

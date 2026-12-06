@@ -46,3 +46,7 @@ Intégrité mémoire et artefacts mobiles consentis, WATCH 016, 018, issue #2, +
 
 ## Extension de veille 2026-12-05 — WATCH-021
 Qualification ALEAPP et intégrité d'artefacts Android synthétiques. +2 JP proposés, 220 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.
+
+
+## Extension proposée — 2026-12-06
+WATCH 024. Qualification de fiabilité de l'instrumentation sur application pédagogique. Application de démonstration créée par OSEF émettant des événements fictifs → journaux de référence → test de stabilité d'une session d'observation locale sur processus propre → manifeste et rapport de non-régression. Aucun détail de contournement ni application tierce. 3 répétitions ; journal de référence intact ; sessions se terminent proprement ou anomalie documentée ; 0 secret, 0 donnée réelle ; ne pas déclarer une capacité de forensic mobile certifiée. Charge maximale 1 JP, coût de développement 110000 FCFA. [Spécification complète](../roadmap/2026-12-06-EXTENSIONS.md) ; issue #2. Non exécutée.

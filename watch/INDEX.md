@@ -38,3 +38,11 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-021 — ALEAPP v2026.5.0 — interface commune et qualification de distribution](WATCH-021.md)
 
 [Briefing et couverture](2026-12-05.md)
+
+## Édition 2026-12-06
+- [WATCH-022 — GIABA — supervision des actifs virtuels et PSAV en Afrique de l'Ouest](WATCH-022.md)
+- [WATCH-023 — Prowler 5.54.0 — évolution des contrôles CIS et preuves de conformité cloud](WATCH-023.md)
+- [WATCH-024 — Frida 17.31.0 — fiabilité de l'instrumentation dynamique](WATCH-024.md)
+- [WATCH-025 — Europol — coopération autour de transactions en cryptoactifs](WATCH-025.md)
+
+[Briefing et couverture](2026-12-06.md)

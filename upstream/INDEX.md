@@ -13,3 +13,6 @@
 - [UP-010 — MVT](UP-010.md)
 
 - [UP-011 — ALEAPP](UP-011.md)
+
+- [UP-012 — Liaison Prowler / Compliance](UP-012.md)
+- [UP-013 — Frida qualification](UP-013.md)
