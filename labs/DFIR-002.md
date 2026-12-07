@@ -50,3 +50,9 @@ Qualification ALEAPP et intégrité d'artefacts Android synthétiques. +2 JP pro
 
 ## Extension proposée — 2026-12-06
 WATCH 024. Qualification de fiabilité de l'instrumentation sur application pédagogique. Application de démonstration créée par OSEF émettant des événements fictifs → journaux de référence → test de stabilité d'une session d'observation locale sur processus propre → manifeste et rapport de non-régression. Aucun détail de contournement ni application tierce. 3 répétitions ; journal de référence intact ; sessions se terminent proprement ou anomalie documentée ; 0 secret, 0 donnée réelle ; ne pas déclarer une capacité de forensic mobile certifiée. Charge maximale 1 JP, coût de développement 110000 FCFA. [Spécification complète](../roadmap/2026-12-06-EXTENSIONS.md) ; issue #2. Non exécutée.
+
+
+## Extension proposée — 2026-12-07 — WATCH-027
+Benchmark frugal de provenance d'images synthétiques. Générateur local de fichiers PGM synthétiques → copie source en lecture seule → transformation contrôlée sur copie → manifeste SHA-256 → oracle de vérité terrain → rapport de limites. Réutiliser le benchmark DFRWS de DFIR-002.
+10 originaux inchangés ; cinq transformations prévues détectées ; 3 répétitions concordantes ; un cas identique non signalé à tort ; rapport explicite : aucune conclusion d'authenticité ou d'identité.
+Charge plafond 1 JP, coût indicatif 110 000 FCFA (à mutualiser). Issue #2. [Architecture, tâches IaC, tests, coûts et compétences](../roadmap/2026-12-07-EXTENSIONS.md). Non exécuté.

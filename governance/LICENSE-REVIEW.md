@@ -24,3 +24,7 @@ ALEAPP v2026.5.0 : code MIT selon release et LICENSE main ; notices embarquées 
 
 ## 2026-12-06
 Prowler OSS Apache-2.0 déclaré : https://github.com/prowler-cloud/prowler?s=09 ; la version 5.54.0 et sa révision dc8ad4a sont confirmées par https://github.com/prowler-cloud/prowler/releases/tag/5.54.0. Licence tag, transitives, benchmarks CIS, produit SaaS et droits de redistribution à vérifier séparément. Frida-core wxWindows Library Licence 3.1 : https://github.com/frida/frida-core/blob/main/COPYING ; ne pas généraliser à tous composants/artefacts ; 17.31.0 candidat seulement. SQLite proposé, vérifier statut et éventuelles extensions à l'implémentation. Aucun SBOM exécuté ni validation juridique.
+
+
+## 2026-12-07
+Velociraptor v0.77.4 : code principal AGPLv3, texte au tag https://github.com/Velocidex/velociraptor/blob/v0.77.4/LICENSE ; obligations de mise à disposition du source correspondant en cas de modification et usage réseau selon section 13 ; vérifier portée, dépendances et redistribution. Documentation https://github.com/Velocidex/velociraptor-docs/blob/master/LICENSE sous CC BY-NC-SA 4.0 : ne pas reprendre dans des cours commerciaux sans droit approprié. CLA externe https://github.com/Velocidex/velociraptor/blob/master/CLA.md à examiner avant contribution. IEEE et BCEAO : documents publics, pas de licence logicielle applicable ; paraphrases/liens, pas de copie de publications. Python 3.11+ candidat déjà examiné ; version corrective, SBOM et licences transitives à valider avant réalisation.

@@ -40,3 +40,9 @@ https://www.interpol.int/content/download/13501/file/INTERPOL_DFL_GlobalGuidelin
 
 ## Extension de veille 2026-12-03
 Dossier d'échange interinstitutionnel fictif (WATCH-009/013), +4 JP proposés. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
+
+
+## Extension proposée — 2026-12-07 — WATCH-026
+Auditabilité des données de supervision (démonstrateur générique). Deux institutions fictives émettent des rapports JSON/CSV → validateur Python → registre de provenance SHA-256 et matrice contrôles/risques → dossier de revue et comparaison d'architectures. SQLite local facultatif ; réutiliser DFIR-002/007, pas de connexion aux infrastructures du SGCB.
+24 rapports dont 4 anomalies attendues ; détection des 4 anomalies injectées, faux positifs mesurés ; 100 % des résultats traçables ; contrôles non testés distincts des conformes ; export et reconstruction déterministes.
+Charge plafond 2 JP, coût indicatif 220 000 FCFA (à mutualiser). Issue #9. [Architecture, tâches IaC, tests, coûts et compétences](../roadmap/2026-12-07-EXTENSIONS.md). Non exécuté.

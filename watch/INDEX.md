@@ -46,3 +46,11 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-025 — Europol — coopération autour de transactions en cryptoactifs](WATCH-025.md)
 
 [Briefing et couverture](2026-12-06.md)
+
+
+## Édition 2026-12-07
+- [WATCH-026 — BCEAO / SGCB — Audit des outils de supervision et modernisation du SI](WATCH-026.md)
+- [WATCH-027 — IEEE WIFS 2026 — recherche en forensic multimédia et sécurité](WATCH-027.md)
+- [WATCH-028 — Velociraptor v0.77.4 — contrôle de collecte et fiabilité des traces](WATCH-028.md)
+
+[Briefing et couverture](2026-12-07.md)

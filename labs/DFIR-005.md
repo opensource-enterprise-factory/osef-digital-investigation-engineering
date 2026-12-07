@@ -40,3 +40,9 @@ https://github.com/google/timesketch
 
 ## Extension de veille 2026-12-04
 Réseau Zeek et chronologie Windows Hayabusa, WATCH 014, 015, issue #4, +6 JP proposés. [Spécifications, prérequis, IaC, recette et coûts](../roadmap/2026-12-04-EXTENSIONS.md). Non exécutée, dépendances et charges à arbitrer.
+
+
+## Extension proposée — 2026-12-07 — WATCH-028
+Endpoint Forensic Reliability & Evidence Export. Fixtures d'événements Windows et Linux fictifs et d'exports JSONL/ZIP contrôlés → analyse locale, hors ligne, d'un format d'export Velociraptor → normalisation UTC avec schéma partagé Zeek/Hayabusa → manifeste DFIR-002 → import Timesketch et rapport. Aucun agent ni serveur distant. Si l'outil exact ne supporte pas les fixtures, limiter le test au parseur/export et documenter l'écart.
+20 événements fictifs dont 3 entrées invalides ; rejet explicite des 3 entrées, aucun événement valide perdu ; timestamps normalisés ; hash source inchangé ; deux exécutions identiques, pas de trafic réseau ni donnée réelle ; pas de validation des contrôles multi-tenant si non testés.
+Charge plafond 3 JP, coût indicatif 330 000 FCFA (à mutualiser). Issue #4. [Architecture, tâches IaC, tests, coûts et compétences](../roadmap/2026-12-07-EXTENSIONS.md). Non exécuté.
