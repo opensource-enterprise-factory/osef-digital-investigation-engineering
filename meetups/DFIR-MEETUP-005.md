@@ -39,3 +39,10 @@ Zeek et Hayabusa : logs synthétiques, correctifs, preuve et chronologie. [Progr
 
 ## Module complémentaire — 2026-12-06
 40 min : 10 évolution CIS et limites ; 15 comparaison de rapports ; 10 collecte et intégrité ; 5 questions. Public DSI, RSSI, SRE, audit. Intervenants à qualifier : référent COMP, ingénieur plateforme, auditeur. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.
+
+
+## Module proposé — WATCH-028 — 2026-12-07
+40 min : 10 min correctifs et modèle de permissions ; 15 min démo import de fixtures ; 10 min test des anomalies et provenance ; 5 min Q/R.
+Public : SOC, CERT/CSIRT, RSSI, équipes Windows/Linux, responsables exploitation et audit.
+Intervenants potentiels : Mainteneur Velociraptor ou contributeur, ingénieur SOC, responsable licences OSS ; aucun invité confirmé.
+Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).

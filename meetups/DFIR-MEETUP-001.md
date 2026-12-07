@@ -43,3 +43,10 @@ AVML et artefacts mobiles : intégrité, consentement, données fictives. [Progr
 
 ## Module complémentaire — 2026-12-06
 30 min : 8 min limites de l'instrumentation ; 12 min démonstration de journaux et oracle d'une app fictive ; 5 min licences ; 5 min Q/R. Public ingénieurs DFIR, QA, chercheurs ; intervenants à qualifier : développeur de test, référent forensic, juriste. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.
+
+
+## Module proposé — WATCH-027 — 2026-12-07
+30 min : 8 min intégrité versus authenticité ; 12 min démo de copies modifiées ; 5 min limites et reproductibilité ; 5 min Q/R.
+Public : Universités, chercheurs, CERT, journalistes spécialisés dans la vérification, responsables formation.
+Intervenants potentiels : Chercheur en traitement du signal, analyste DFIR, juriste ou DPO ; aucun invité confirmé.
+Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).

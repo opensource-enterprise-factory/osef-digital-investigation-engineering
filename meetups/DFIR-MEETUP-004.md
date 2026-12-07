@@ -35,3 +35,10 @@ Transfert de compétences, identification de cas d'usage légitimes, formations,
 
 ## Extension de veille 2026-12-03
 Séquence coopération, GIABA et DFRWS, WATCH-009/012/013. [Architecture, coûts et recette / programme](../roadmap/2026-12-03-EXTENSIONS.md). Proposition non validée.
+
+
+## Module proposé — WATCH-026 — 2026-12-07
+45 min : 10 min lecture du besoin SupTech ; 15 min démo rapports fictifs ; 10 min comparaison architecture/TCO et limites ; 10 min Q/R.
+Public : Directeurs de supervision, DSI, audit interne, responsables données, RSSI des régulateurs et banques.
+Intervenants potentiels : Auditeur SI CISA, architecte data, spécialiste supervision bancaire ; aucun invité confirmé.
+Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).
