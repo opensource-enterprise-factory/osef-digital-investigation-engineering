@@ -50,3 +50,8 @@ AVML et artefacts mobiles : intégrité, consentement, données fictives. [Progr
 Public : Universités, chercheurs, CERT, journalistes spécialisés dans la vérification, responsables formation.
 Intervenants potentiels : Chercheur en traitement du signal, analyste DFIR, juriste ou DPO ; aucun invité confirmé.
 Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).
+
+
+## Extension proposée — 2026-12-08
+Module 45 min : MobSF, SQLite et C2PA ; 10 min contexte/licences, 15 démo rapports synthétiques, 10 provenance, 10 Q/R. Public RSSI/AppSec, CERT, universités, DPO ; intervenants mainteneurs/chercheur/QA potentiels. Remplace ou mutualise les modules existants.
+[Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.

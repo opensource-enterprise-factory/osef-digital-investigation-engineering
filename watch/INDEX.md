@@ -54,3 +54,10 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-028 — Velociraptor v0.77.4 — contrôle de collecte et fiabilité des traces](WATCH-028.md)
 
 [Briefing et couverture](2026-12-07.md)
+
+## Édition 2026-12-08
+- [WATCH-029 — MobSF v4.7.1](WATCH-029.md)
+- [WATCH-030 — FQLite 5.41](WATCH-030.md)
+- [WATCH-027 — Enrichissement du programme WIFS, C2PA et AML](WATCH-027.md) (identifiant conservé)
+
+[Briefing et couverture](2026-12-08.md)

@@ -19,3 +19,7 @@
 
 
 - [UP-014 — Velociraptor](UP-014.md)
+
+- [UP-015 — MobSF](UP-015.md)
+- [UP-016 — FQLite](UP-016.md)
+- [UP-017 — c2pa-rs](UP-017.md)

@@ -43,3 +43,8 @@ Séquence KYB et fraude, WATCH-010/011. [Architecture, coûts et recette / progr
 
 ## Module complémentaire — 2026-12-06
 45 min : 10 enjeux GIABA et GAFI 15 ; 15 démonstration rapprochement fictif ; 10 limites d'attribution et gouvernance ; 10 échanges. Public : CENTIF, ANIF, banques, PSP/PSAV autorisés, superviseurs. Intervenants à qualifier : responsable AML, juriste régional, ingénieur données. [Plan](../roadmap/2026-12-06-EXTENSIONS.md). À fusionner dans la durée existante avant annonce ; intervenants non contactés.
+
+
+## Extension proposée — 2026-12-08
+Module 30 min : 8 contexte AML, 12 agrégats fictifs, 5 limites et faux rapprochements, 5 Q/R. Public banques/CENTIF/ANIF/superviseurs, intervenants AML/cryptographe/DPO potentiels.
+[Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.

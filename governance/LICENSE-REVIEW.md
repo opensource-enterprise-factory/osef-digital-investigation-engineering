@@ -28,3 +28,8 @@ Prowler OSS Apache-2.0 déclaré : https://github.com/prowler-cloud/prowler?s=09
 
 ## 2026-12-07
 Velociraptor v0.77.4 : code principal AGPLv3, texte au tag https://github.com/Velocidex/velociraptor/blob/v0.77.4/LICENSE ; obligations de mise à disposition du source correspondant en cas de modification et usage réseau selon section 13 ; vérifier portée, dépendances et redistribution. Documentation https://github.com/Velocidex/velociraptor-docs/blob/master/LICENSE sous CC BY-NC-SA 4.0 : ne pas reprendre dans des cours commerciaux sans droit approprié. CLA externe https://github.com/Velocidex/velociraptor/blob/master/CLA.md à examiner avant contribution. IEEE et BCEAO : documents publics, pas de licence logicielle applicable ; paraphrases/liens, pas de copie de publications. Python 3.11+ candidat déjà examiné ; version corrective, SBOM et licences transitives à valider avant réalisation.
+
+
+## Extension proposée — 2026-12-08
+MobSF 4.7.1 GPL-3.0-only déclaré par https://pypi.org/project/mobsf/4.7.1/, licence du tag non accessible lors de la lecture ; FQLite Apache-2.0 déclaré par https://github.com/pawlaszczyk/fqlite, texte du tag 5.41 non accessible ; c2pa-rs MIT OU Apache-2.0 déclaré par https://github.com/contentauth/c2pa-rs, version compatible à sélectionner. C2PA 2.5 : spécification, pas licence logicielle. Vérifier obligations GPL en cas de distribution, notices, droits de documentation, SBOM, versions, digests, CLA/DCO et licences transitives. Pas d'audit binaire ni juridique.
+[Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.
