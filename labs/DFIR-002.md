@@ -56,3 +56,8 @@ WATCH 024. Qualification de fiabilité de l'instrumentation sur application péd
 Benchmark frugal de provenance d'images synthétiques. Générateur local de fichiers PGM synthétiques → copie source en lecture seule → transformation contrôlée sur copie → manifeste SHA-256 → oracle de vérité terrain → rapport de limites. Réutiliser le benchmark DFRWS de DFIR-002.
 10 originaux inchangés ; cinq transformations prévues détectées ; 3 répétitions concordantes ; un cas identique non signalé à tort ; rapport explicite : aucune conclusion d'authenticité ou d'identité.
 Charge plafond 1 JP, coût indicatif 110 000 FCFA (à mutualiser). Issue #2. [Architecture, tâches IaC, tests, coûts et compétences](../roadmap/2026-12-07-EXTENSIONS.md). Non exécuté.
+
+
+## Extension proposée — 2026-12-08
+WATCH-029 et 027 : qualification des rapports MobSF 4.7.1 (2 JP) et états de provenance C2PA (1 JP), sur fixtures locales ; recette détaillée dans le plan. Total plafond 3 JP/330 000 FCFA. Aucun accès à des téléphones ou applications tiers.
+[Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.

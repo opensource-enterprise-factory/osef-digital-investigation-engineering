@@ -37,3 +37,8 @@ https://www.autopsy.com/
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+
+## Extension proposée — 2026-12-08
+WATCH-030 : qualification des exports FQLite 5.41 sur base SQLite synthétique, lecture seule, oracle SQLite et comparaison des rapports. Pas de MCP, déchiffrement ni données tierces. 2 JP/220 000 FCFA.
+[Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.
