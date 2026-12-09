@@ -61,3 +61,14 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 - [WATCH-027 — Enrichissement du programme WIFS, C2PA et AML](WATCH-027.md) (identifiant conservé)
 
 [Briefing et couverture](2026-12-08.md)
+
+
+
+## Édition 2026-12-09
+- [WATCH-031 — Exchange SE, CVE-2026-145693](WATCH-031.md)
+- [WATCH-032 — Crush Forensics v0.27.0](WATCH-032.md)
+- [WATCH-033 — IRMind v0.7.5](WATCH-033.md)
+- [WATCH-026](WATCH-026.md) : dates BCEAO divergentes ; [WATCH-012](WATCH-012.md) : échéance DFRWS ; [WATCH-027](WATCH-027.md) : programme WIFS.
+
+[Briefing](2026-12-09.md)
+
