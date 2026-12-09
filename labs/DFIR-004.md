@@ -43,3 +43,7 @@ Gouvernance de l'investigation d'agents IA, WATCH 017, issue #8, +3 JP proposés
 
 ## Extension de veille 2026-12-05 — WATCH-020
 Chronologie d'incident et restauration vérifiée. +1 JP proposés, 110 000 FCFA de coût de développement hypothétique. [Plan détaillé](../roadmap/2026-12-05-EXTENSIONS.md). Réutilisation obligatoire des travaux antérieurs, pas de déploiement ni de validation.
+
+
+## Extension proposée — 2026-12-09
+WATCH-033 : Reconstruction de dossiers IA par version, démo locale IRMind sans réseau. 2 JP / 220 000 FCFA maximum, mutualisation obligatoire. [Plan détaillé](../roadmap/2026-12-09-EXTENSIONS.md). Non exécuté.
