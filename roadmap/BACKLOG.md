@@ -92,3 +92,7 @@ Recette : 100% appels tests corrélés, zéro secret clair. Preuves : PR IaC, SB
 Recette : zéro fuite inter-tenant en test, avis juridique à obtenir. Preuves : PR IaC, SBOM, rapport, tests et nettoyage. Responsable à attribuer.
 
 Total : 54 JP hors pilotage et aléas. Prévoir 20% de réserve (10,8 JP). Sprints proposés : S1 002/006 ; S2 005/008 ; S3 001 ; S4 003/004 ; S5 007. Durées calendaires selon capacité réelle.
+
+
+## Extension proposée — 2026-12-09
+6 JP maximum non approuvés, issues #4, #3, #8. [Plan](2026-12-09-EXTENSIONS.md). Cumul brut historique annoncé 108 JP, réserve 20% 129,6 JP ; non RAF.

@@ -33,3 +33,7 @@ Velociraptor v0.77.4 : code principal AGPLv3, texte au tag https://github.com/Ve
 ## Extension proposée — 2026-12-08
 MobSF 4.7.1 GPL-3.0-only déclaré par https://pypi.org/project/mobsf/4.7.1/, licence du tag non accessible lors de la lecture ; FQLite Apache-2.0 déclaré par https://github.com/pawlaszczyk/fqlite, texte du tag 5.41 non accessible ; c2pa-rs MIT OU Apache-2.0 déclaré par https://github.com/contentauth/c2pa-rs, version compatible à sélectionner. C2PA 2.5 : spécification, pas licence logicielle. Vérifier obligations GPL en cas de distribution, notices, droits de documentation, SBOM, versions, digests, CLA/DCO et licences transitives. Pas d'audit binaire ni juridique.
 [Plan détaillé](../roadmap/2026-12-08-EXTENSIONS.md). Aucun test exécuté, aucun engagement.
+
+
+## Extension proposée — 2026-12-09
+Crush v0.27.0 Apache-2.0 et IRMind v0.7.5 MIT OU Apache-2.0 déclarés sur dépôts principaux ; lectures au tag exact non abouties. Exchange SE propriétaire, aucune redistribution/installation au Lab. Versions, digests, notices, SBOM et licences transitives à vérifier avant réalisation. Sources WATCH-031–033.

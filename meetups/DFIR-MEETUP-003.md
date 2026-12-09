@@ -39,3 +39,7 @@ Mandats d'investigation IA, minimisation et revue. [Programme, durée, public et
 ## Complément 2026-12-05 — WATCH-020
 30 min au Meetup 003 : 10 min incident et prudence d'attribution, 10 min reconstruction et restauration simulée, 10 min débat. Public RSSI, DSI administration, SRE, DPO ; intervenants possibles : responsable CSIRT, juriste, ingénieur fiabilité.
 [Plan](../roadmap/2026-12-05-EXTENSIONS.md). Aucun invité contacté ni date confirmée.
+
+
+## Extension proposée — 2026-12-09
+WATCH-033 : 30 min : limites IA 8, démo versionnée 12, revue humaine 5, Q/R 5 ; SOC/RSSI/IA/DPO, mainteneur et juriste potentiels. [Plan détaillé](../roadmap/2026-12-09-EXTENSIONS.md). Aucun invité contacté ; intégrer sans rallonge automatique.

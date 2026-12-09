@@ -28,3 +28,7 @@ Normes : DAO : ITIL, COBIT, ISO/IEC 27001 et principes de Bâle pertinents. Comp
 Compétences : Audit SI, gouvernance data, architecture, sécurité et résilience, supervision bancaire, rédaction de marchés publics.
 
 Statut : proposé ; sources vérifiées, pas de Lab exécuté, pas de contact ni soumission.
+
+
+## Extension proposée — 2026-12-09
+La page détaillée BCEAO affiche publication 6 décembre, la liste 4 décembre ; conserver les deux dates faute de confirmation. Date limite 29 janvier 2027 16h30 TU ; clarification 19 janvier. Éligibilité non démontrée. Sources : https://www.bceao.int/fr/appels-offres/recrutement-dun-cabinet-pour-la-realisation-dune-mission-daudit-des-outils et https://downloads.bceao.int/index.php/fr/appels-offres/appels-offres-marches-publics-achats?page=2 . Additifs non exhaustivement contrôlés.

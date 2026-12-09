@@ -23,3 +23,8 @@
 - [UP-015 — MobSF](UP-015.md)
 - [UP-016 — FQLite](UP-016.md)
 - [UP-017 — c2pa-rs](UP-017.md)
+
+
+- [UP-018 — Crush Forensics](UP-018.md)
+- [UP-019 — IRMind](UP-019.md)
+
