@@ -46,3 +46,7 @@ Zeek et Hayabusa : logs synthétiques, correctifs, preuve et chronologie. [Progr
 Public : SOC, CERT/CSIRT, RSSI, équipes Windows/Linux, responsables exploitation et audit.
 Intervenants potentiels : Mainteneur Velociraptor ou contributeur, ingénieur SOC, responsable licences OSS ; aucun invité confirmé.
 Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).
+
+
+## Extension proposée — 2026-12-09
+WATCH-031 : 30 min : avis éditeur 8, démo 12, limites 5, Q/R 5 ; SOC/RSSI/DSI, analyste SOC et DPO potentiels. [Plan détaillé](../roadmap/2026-12-09-EXTENSIONS.md). Aucun invité contacté ; intégrer sans rallonge automatique.
