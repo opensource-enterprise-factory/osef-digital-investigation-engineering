@@ -14,3 +14,7 @@ Décider avant le 8 décembre d'une proposition d'atelier ; article uniquement s
 [DFIR-002](../labs/DFIR-002.md) ; [Meetup 004](../meetups/DFIR-MEETUP-004.md) ; [BUS-007](../business/BUS-007.md) ; [UP-005](../upstream/UP-005.md) ; [plan détaillé et coûts](../roadmap/2026-12-03-EXTENSIONS.md).
 
 Statut : faits institutionnels attribués ; applications proposées, non testées. Licence des publications non vérifiée ; paraphrase seulement.
+
+
+## Extension proposée — 2026-12-09
+Ateliers/présentations DFRWS Europe : 18 décembre 2026, notification au fil de l'eau selon places ; posters 26 février 2027. https://dfrws.org/conferences/dfceurope2027/ . Aucune soumission. Atelier méthodologique si benchmark non validé.
