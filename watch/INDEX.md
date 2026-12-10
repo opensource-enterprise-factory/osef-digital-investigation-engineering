@@ -72,3 +72,10 @@ Correspondance briefing initial 001→007, 002→001, 003→002, 004→008, 005�
 
 [Briefing](2026-12-09.md)
 
+
+## Édition 2026-12-10
+- [WATCH-034 — UAC v3.5.0](WATCH-034.md)
+- [WATCH-035 — eDiscovery et revue documentaire](WATCH-035.md)
+- [WATCH-026 — Correction marchés COBAC](WATCH-026.md)
+
+[Briefing](2026-12-10.md)

@@ -50,3 +50,6 @@ Démonstration exclusivement synthétique ; arbitrer les modules existants au li
 
 ## Extension proposée — 2026-12-09
 WATCH-031 : 30 min : avis éditeur 8, démo 12, limites 5, Q/R 5 ; SOC/RSSI/DSI, analyste SOC et DPO potentiels. [Plan détaillé](../roadmap/2026-12-09-EXTENSIONS.md). Aucun invité contacté ; intégrer sans rallonge automatique.
+
+## EXT-DFIR-20261210
+Module UAC transfert fiable 30 min ; programme, démonstration et intervenants potentiels [plan A](../roadmap/2026-12-10-EXTENSIONS.md). Remplacer un module existant, pas de rallonge automatique.

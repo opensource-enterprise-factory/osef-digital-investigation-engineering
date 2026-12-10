@@ -37,3 +37,6 @@ https://github.com/dfir-iris/iris-web
 - [ ] Déployer uniquement en environnement isolé
 - [ ] Exécuter jeux synthétiques et collecter résultats
 - [ ] Relecture sécurité, juridique et documentation
+
+## EXT-DFIR-20261210
+WATCH-035 : workflow eDiscovery synthétique, conservation, double revue et export minimisé. 2 JP / 220 000 FCFA plafond. [Architecture, IaC, étapes et recette](../roadmap/2026-12-10-EXTENSIONS.md). Non exécuté.

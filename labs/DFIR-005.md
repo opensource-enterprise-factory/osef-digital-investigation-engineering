@@ -50,3 +50,6 @@ Charge plafond 3 JP, coût indicatif 330 000 FCFA (à mutualiser). Issue #4. [
 
 ## Extension proposée — 2026-12-09
 WATCH-031 : Preuves incident messagerie, 24 événements fictifs, contrôle de statut d'atténuation sans Exchange réel. 2 JP / 220 000 FCFA maximum, mutualisation obligatoire. [Plan détaillé](../roadmap/2026-12-09-EXTENSIONS.md). Non exécuté.
+
+## EXT-DFIR-20261210
+WATCH-034 : assurance transfert et reprise sur archives fictives locales, 2 JP / 220 000 FCFA plafond. [Architecture, IaC, étapes et recette](../roadmap/2026-12-10-EXTENSIONS.md). Non exécuté.

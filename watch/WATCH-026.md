@@ -32,3 +32,6 @@ Statut : proposé ; sources vérifiées, pas de Lab exécuté, pas de contact ni
 
 ## Extension proposée — 2026-12-09
 La page détaillée BCEAO affiche publication 6 décembre, la liste 4 décembre ; conserver les deux dates faute de confirmation. Date limite 29 janvier 2027 16h30 TU ; clarification 19 janvier. Éligibilité non démontrée. Sources : https://www.bceao.int/fr/appels-offres/recrutement-dun-cabinet-pour-la-realisation-dune-mission-daudit-des-outils et https://downloads.bceao.int/index.php/fr/appels-offres/appels-offres-marches-publics-achats?page=2 . Additifs non exhaustivement contrôlés.
+
+## Vérification 2026-12-10
+BCEAO : source https://downloads.bceao.int/index.php/fr/appels-offres/recrutement-dun-cabinet-pour-la-realisation-dune-mission-daudit-des-outils affiche 4 décembre, échéances inchangées. COBAC EDI 01/COBAC/DSI/2026 : PDF signé le 13 avril 2026 et échéance 15 mai 2026 à 23h59 Libreville (p.2, https://www.beac.int/wp-content/uploads/2026/04/COBAC-Avis-n%C2%B001.pdf), dépassée sauf relance non confirmée. AMI 02/COBAC/DSI/2026 SDSI : document daté du 30 décembre 2026 alors que la veille est au 10 décembre ; échéance imprimée 31 décembre (p.5, https://www.beac.int/wp-content/uploads/2026/04/AMI_SDI_COBAC2026.pdf). Ne pas traiter comme ouvert sans clarification officielle. Aucun contact.

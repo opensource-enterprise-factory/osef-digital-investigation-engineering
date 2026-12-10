@@ -37,3 +37,6 @@ MobSF 4.7.1 GPL-3.0-only déclaré par https://pypi.org/project/mobsf/4.7.1/, li
 
 ## Extension proposée — 2026-12-09
 Crush v0.27.0 Apache-2.0 et IRMind v0.7.5 MIT OU Apache-2.0 déclarés sur dépôts principaux ; lectures au tag exact non abouties. Exchange SE propriétaire, aucune redistribution/installation au Lab. Versions, digests, notices, SBOM et licences transitives à vérifier avant réalisation. Sources WATCH-031–033.
+
+## EXT-DFIR-20261210
+UAC : Apache-2.0 indiqué sur script principal main, https://github.com/tclahr/uac/blob/main/uac ; licences tierces https://github.com/tclahr/uac/blob/main/LICENSES.md. Tag v3.5.0 non vérifié ; SBOM et audit avant utilisation/redistribution. EDRM 2.0 référentiel méthodologique, pas une licence logicielle.

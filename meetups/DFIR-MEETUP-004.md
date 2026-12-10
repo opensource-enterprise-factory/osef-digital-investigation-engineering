@@ -42,3 +42,6 @@ Séquence coopération, GIABA et DFRWS, WATCH-009/012/013. [Architecture, coûts
 Public : Directeurs de supervision, DSI, audit interne, responsables données, RSSI des régulateurs et banques.
 Intervenants potentiels : Auditeur SI CISA, architecte data, spécialiste supervision bancaire ; aucun invité confirmé.
 Démonstration exclusivement synthétique ; arbitrer les modules existants au lieu d'allonger le programme automatiquement. [Plan](../roadmap/2026-12-07-EXTENSIONS.md).
+
+## EXT-DFIR-20261210
+Module eDiscovery 30 min ; programme, démonstration et publics [plan B](../roadmap/2026-12-10-EXTENSIONS.md). Aucun contact.

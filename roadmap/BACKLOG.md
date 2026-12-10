@@ -96,3 +96,6 @@ Total : 54 JP hors pilotage et aléas. Prévoir 20% de réserve (10,8 JP). Sprin
 
 ## Extension proposée — 2026-12-09
 6 JP maximum non approuvés, issues #4, #3, #8. [Plan](2026-12-09-EXTENSIONS.md). Cumul brut historique annoncé 108 JP, réserve 20% 129,6 JP ; non RAF.
+
+## EXT-DFIR-20261210
+4 JP maximum, #4 et #5, 440 000 FCFA. Cumul brut historique annoncé 112 JP, réserve 134,4 JP ; non RAF. [Plan](2026-12-10-EXTENSIONS.md). Mutualisation et approbation requises.
